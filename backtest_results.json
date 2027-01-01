@@ -650,7 +650,7 @@
         "T+5": {
           "count": 3,
           "winRate": 33.3,
-          "avgChange": -2.26
+          "avgChange": -2.25
         }
       }
     },
@@ -1272,21 +1272,21 @@
     },
     "W": {
       "頂": {
-        "total": 46,
+        "total": 47,
         "T+1": {
-          "count": 46,
-          "winRate": 32.6,
-          "avgChange": 1.48
+          "count": 47,
+          "winRate": 31.9,
+          "avgChange": 1.45
         },
         "T+3": {
-          "count": 46,
-          "winRate": 39.1,
-          "avgChange": 1.47
+          "count": 47,
+          "winRate": 38.3,
+          "avgChange": 1.52
         },
         "T+5": {
-          "count": 46,
-          "winRate": 43.5,
-          "avgChange": 1.6
+          "count": 47,
+          "winRate": 42.6,
+          "avgChange": 1.56
         }
       },
       "底": {
@@ -1304,7 +1304,7 @@
         "T+5": {
           "count": 14,
           "winRate": 42.9,
-          "avgChange": 3.14
+          "avgChange": 3.12
         }
       }
     },
@@ -1453,12 +1453,12 @@
         "T+3": {
           "count": 20,
           "winRate": 55.0,
-          "avgChange": 0.75
+          "avgChange": 0.76
         },
         "T+5": {
           "count": 20,
           "winRate": 45.0,
-          "avgChange": 1.62
+          "avgChange": 1.63
         }
       }
     },
@@ -1737,18 +1737,18 @@
         "total": 53,
         "T+1": {
           "count": 53,
-          "winRate": 52.8,
-          "avgChange": -0.32
+          "winRate": 47.2,
+          "avgChange": -0.22
         },
         "T+3": {
           "count": 53,
-          "winRate": 49.1,
-          "avgChange": 0.01
+          "winRate": 47.2,
+          "avgChange": 0.1
         },
         "T+5": {
           "count": 53,
-          "winRate": 52.8,
-          "avgChange": 0.03
+          "winRate": 50.9,
+          "avgChange": 0.04
         }
       },
       "底": {
@@ -1756,16 +1756,16 @@
         "T+1": {
           "count": 19,
           "winRate": 36.8,
-          "avgChange": -0.6
+          "avgChange": -0.65
         },
         "T+3": {
           "count": 19,
           "winRate": 52.6,
-          "avgChange": -0.37
+          "avgChange": -0.34
         },
         "T+5": {
           "count": 19,
-          "winRate": 63.2,
+          "winRate": 57.9,
           "avgChange": 1.23
         }
       }
@@ -1891,18 +1891,18 @@
         "total": 42,
         "T+1": {
           "count": 42,
-          "winRate": 31.0,
-          "avgChange": 0.46
+          "winRate": 33.3,
+          "avgChange": 0.44
         },
         "T+3": {
           "count": 42,
-          "winRate": 45.2,
-          "avgChange": -0.19
+          "winRate": 42.9,
+          "avgChange": -0.15
         },
         "T+5": {
           "count": 42,
           "winRate": 42.9,
-          "avgChange": -0.33
+          "avgChange": -0.32
         }
       },
       "底": {
@@ -1910,17 +1910,17 @@
         "T+1": {
           "count": 13,
           "winRate": 46.2,
-          "avgChange": -0.37
+          "avgChange": -0.22
         },
         "T+3": {
           "count": 13,
-          "winRate": 46.2,
-          "avgChange": 0.96
+          "winRate": 53.8,
+          "avgChange": 0.92
         },
         "T+5": {
           "count": 13,
           "winRate": 46.2,
-          "avgChange": 0.78
+          "avgChange": 0.64
         }
       }
     },
@@ -2042,21 +2042,21 @@
     },
     "W": {
       "頂": {
-        "total": 36,
+        "total": 38,
         "T+1": {
-          "count": 36,
-          "winRate": 61.1,
-          "avgChange": -0.13
+          "count": 38,
+          "winRate": 57.9,
+          "avgChange": 0.03
         },
         "T+3": {
-          "count": 36,
-          "winRate": 52.8,
-          "avgChange": 0.64
+          "count": 38,
+          "winRate": 47.4,
+          "avgChange": 0.57
         },
         "T+5": {
-          "count": 36,
-          "winRate": 44.4,
-          "avgChange": 2.35
+          "count": 38,
+          "winRate": 42.1,
+          "avgChange": 2.36
         }
       },
       "底": {
@@ -2073,8 +2073,8 @@
         },
         "T+5": {
           "count": 22,
-          "winRate": 54.5,
-          "avgChange": -1.17
+          "winRate": 50.0,
+          "avgChange": -1.51
         }
       }
     },
@@ -2196,39 +2196,39 @@
     },
     "W": {
       "頂": {
-        "total": 52,
+        "total": 54,
         "T+1": {
-          "count": 52,
-          "winRate": 40.4,
-          "avgChange": 0.21
+          "count": 54,
+          "winRate": 42.6,
+          "avgChange": 0.09
         },
         "T+3": {
-          "count": 52,
-          "winRate": 40.4,
-          "avgChange": 0.44
+          "count": 54,
+          "winRate": 40.7,
+          "avgChange": 0.37
         },
         "T+5": {
-          "count": 52,
-          "winRate": 36.5,
-          "avgChange": 0.78
+          "count": 54,
+          "winRate": 40.7,
+          "avgChange": 0.69
         }
       },
       "底": {
-        "total": 16,
+        "total": 17,
         "T+1": {
-          "count": 16,
-          "winRate": 43.8,
-          "avgChange": 0.19
+          "count": 17,
+          "winRate": 47.1,
+          "avgChange": 0.3
         },
         "T+3": {
-          "count": 16,
-          "winRate": 50.0,
-          "avgChange": -0.45
+          "count": 17,
+          "winRate": 52.9,
+          "avgChange": -0.71
         },
         "T+5": {
-          "count": 16,
-          "winRate": 56.2,
-          "avgChange": 0.66
+          "count": 17,
+          "winRate": 58.8,
+          "avgChange": 0.45
         }
       }
     },
@@ -2350,58 +2350,58 @@
     },
     "W": {
       "頂": {
-        "total": 47,
+        "total": 46,
         "T+1": {
-          "count": 47,
-          "winRate": 55.3,
-          "avgChange": 0.06
+          "count": 46,
+          "winRate": 56.5,
+          "avgChange": -0.14
         },
         "T+3": {
-          "count": 47,
-          "winRate": 36.2,
-          "avgChange": 0.36
+          "count": 46,
+          "winRate": 34.8,
+          "avgChange": 0.22
         },
         "T+5": {
-          "count": 47,
-          "winRate": 38.3,
-          "avgChange": 0.63
+          "count": 46,
+          "winRate": 39.1,
+          "avgChange": 0.64
         }
       },
       "底": {
-        "total": 21,
+        "total": 19,
         "T+1": {
-          "count": 21,
-          "winRate": 61.9,
-          "avgChange": 0.92
+          "count": 19,
+          "winRate": 57.9,
+          "avgChange": 0.79
         },
         "T+3": {
-          "count": 21,
-          "winRate": 71.4,
-          "avgChange": 2.31
+          "count": 19,
+          "winRate": 73.7,
+          "avgChange": 2.38
         },
         "T+5": {
-          "count": 21,
-          "winRate": 66.7,
-          "avgChange": 2.81
+          "count": 19,
+          "winRate": 68.4,
+          "avgChange": 2.99
         }
       }
     },
     "D": {
       "頂": {
-        "total": 196,
+        "total": 197,
         "T+1": {
-          "count": 196,
-          "winRate": 44.4,
+          "count": 197,
+          "winRate": 44.7,
           "avgChange": 0.08
         },
         "T+3": {
-          "count": 196,
-          "winRate": 50.0,
+          "count": 197,
+          "winRate": 49.7,
           "avgChange": 0.13
         },
         "T+5": {
-          "count": 196,
-          "winRate": 47.4,
+          "count": 197,
+          "winRate": 47.2,
           "avgChange": 0.24
         }
       },
@@ -2504,39 +2504,39 @@
     },
     "W": {
       "頂": {
-        "total": 60,
+        "total": 61,
         "T+1": {
-          "count": 60,
-          "winRate": 45.0,
-          "avgChange": -0.06
+          "count": 61,
+          "winRate": 47.5,
+          "avgChange": -0.08
         },
         "T+3": {
-          "count": 60,
-          "winRate": 41.7,
-          "avgChange": 0.37
+          "count": 61,
+          "winRate": 42.6,
+          "avgChange": 0.36
         },
         "T+5": {
-          "count": 60,
-          "winRate": 40.0,
-          "avgChange": 0.6
+          "count": 61,
+          "winRate": 37.7,
+          "avgChange": 0.62
         }
       },
       "底": {
-        "total": 28,
+        "total": 31,
         "T+1": {
-          "count": 28,
-          "winRate": 67.9,
-          "avgChange": 1.02
+          "count": 31,
+          "winRate": 64.5,
+          "avgChange": 0.93
         },
         "T+3": {
-          "count": 28,
-          "winRate": 71.4,
-          "avgChange": 1.2
+          "count": 31,
+          "winRate": 67.7,
+          "avgChange": 0.93
         },
         "T+5": {
-          "count": 28,
-          "winRate": 64.3,
-          "avgChange": 1.84
+          "count": 31,
+          "winRate": 64.5,
+          "avgChange": 1.68
         }
       }
     },
@@ -2658,39 +2658,39 @@
     },
     "W": {
       "頂": {
-        "total": 52,
+        "total": 49,
         "T+1": {
-          "count": 52,
-          "winRate": 55.8,
-          "avgChange": -0.26
+          "count": 49,
+          "winRate": 51.0,
+          "avgChange": -0.13
         },
         "T+3": {
-          "count": 52,
-          "winRate": 44.2,
-          "avgChange": 0.09
+          "count": 49,
+          "winRate": 42.9,
+          "avgChange": 0.28
         },
         "T+5": {
-          "count": 52,
-          "winRate": 44.2,
-          "avgChange": 0.34
+          "count": 49,
+          "winRate": 42.9,
+          "avgChange": 0.44
         }
       },
       "底": {
-        "total": 21,
+        "total": 20,
         "T+1": {
-          "count": 21,
-          "winRate": 57.1,
-          "avgChange": 0.32
+          "count": 20,
+          "winRate": 60.0,
+          "avgChange": 0.36
         },
         "T+3": {
-          "count": 21,
-          "winRate": 66.7,
-          "avgChange": 0.24
+          "count": 20,
+          "winRate": 65.0,
+          "avgChange": 0.17
         },
         "T+5": {
-          "count": 21,
-          "winRate": 76.2,
-          "avgChange": 2.61
+          "count": 20,
+          "winRate": 70.0,
+          "avgChange": 2.13
         }
       }
     },
